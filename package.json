@@ -54,7 +54,7 @@
         "@testing-library/react": "^16.3.0",
         "eslint": "^8.57.1",
         "eslint-config-react-app": "^7.0.1",
-        "eslint-plugin-prettier": "^5.5.4",
+        "eslint-plugin-prettier": "^5.5.7",
         "firebase-tools": "^14.25.1",
         "jsdom": "^27.2.0",
         "prettier": "^3.6.2",
